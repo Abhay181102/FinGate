@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://fingate-backend.onrender.com/api/:path*"
+    }
+  ]
+}
+

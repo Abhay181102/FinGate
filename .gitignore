@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Python
+ml-service/venv/
+__pycache__/
+*.pyc
+
+# Environment files (contain secrets)
+backend/.env
+frontend/.env
+ml-service/.env
+
+# Build output
+frontend/dist/
+
+# Runtime cache (regenerated)
+ml-service/cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

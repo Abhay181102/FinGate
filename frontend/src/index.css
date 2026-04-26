@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-profit: #059669;
+  --color-loss: #dc2626;
+  --color-stocks: #3b82f6;
+  --color-etfs: #10b981;
+  --color-bonds: #f59e0b;
+  --color-commodities: #eab308;
+  --color-crypto: #8b5cf6;
+  --color-savings: #6b7280;
+
+  /* brand font, loaded from google fonts */
+  --font-display: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+}
